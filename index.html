@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Quiz Challenge</title>
+<link rel="stylesheet" href="app.css" />
+</head>
+<body>
+<!-- Instruction Page -->
+<div id="instruction-page" class="page active">
+    <h1>Welcome to the Quiz Challenge</h1>
+    <p>
+    📘 You will have <b>30 minutes</b> to answer 15 questions.<br />
+    ✅ Each correct answer gives <b>2 marks</b>.<br />
+    ❌ No negative marking.<br />
+    ⏳ Once answered, you can’t change your answer.<br />
+    🎨 Question Navigation Colors:<br>
+    ⚪ White → Not attempted<br>
+    🔵 Blue → Current question<br>
+    🟩 Green → Correct answer<br>
+    🟥 Red → Wrong answer<br>
+    🟨 Yellow → Review marked
+    </p>
+    <button id="start-quiz-btn" class="btn start-btn">Start Quiz</button>
+</div>
+
+<!-- Main Quiz Page -->
+<div id="quiz-page" class="page">
+    <div class="status-bar">
+        <div id="timer">Time Left: 30:00</div>
+        <div id="attempt-display">Attempted: 0 / 15</div>
+    </div>
+
+    <div class="question-nav" id="question-nav"></div>
+
+    <div id="question-container">
+        <h2 id="question-text">Question text</h2>
+        <div id="answer-buttons" class="btn-grid"></div>
+    </div>
+
+    <div class="navigation">
+        <button id="prev-btn" class="btn small-btn">Previous</button>
+        <button id="skip-btn" class="btn small-btn">Skip</button>
+        <button id="review-btn" class="btn small-btn">Mark for Review</button>
+        <button id="next-btn" class="btn small-btn">Next</button>
+        <button id="submit-btn" class="btn small-btn">Submit Quiz</button>
+    </div>
+</div>
+
+<!-- Result Page -->
+<div id="result-page" class="page">
+    <h2>Quiz Completed 🎉</h2>
+    <p id="result-summary"></p>
+    <button id="restart-btn" class="btn start-btn">Restart Quiz</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
